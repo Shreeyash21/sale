@@ -1,0 +1,6 @@
+{
+  "name": "SalesTrack",
+  "description": "Enterprise Sales Pipeline & Expense Management System with Deal-Level Cost Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
